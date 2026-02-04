@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+    display: flex;
+    margin: 15px auto;
+    margin-left: 100px;
+    padding-bottom: 50px;
+}
+
+.cd1 {
+    margin-left: 300px;
+    margin-top: 13px;
+    font-size: 15px;
+    color: rgb(118, 107, 107) ;
+}
+
+.cd2 {
+    margin-left: 40px;
+    margin-top: 13px;
+    font-size: 15px;
+    color: rgb(118, 107, 107) ;
+}
+
+.cd3 {
+    margin-left: 40px;
+    margin-top: 13px;
+    font-size: 15px;
+    color: rgb(118, 107, 107) ;
+}
+
+.cd4 {
+    margin-left: 40px;
+    margin-top: 13px;
+    font-size: 15px;
+    color: rgb(118, 107, 107) ;
+}
+
+
+.cd5 {
+    margin-left: 40px;
+    margin-top: 13px;
+    font-size: 15px;
+    color: rgb(118, 107, 107) ;
+}
+
+.cd6 {
+    margin-left: 200px;
+    margin-top: 13px;
+    font-size: 15px;
+}
+
+.cd7 {
+    margin-left: 100px;
+    margin-top: 4px;
+    font-size: 15px;
+    padding: 8px 18px;
+    border: 2px solid #f53838;
+    border-radius: 20px;
+    color: #f53838;
+}
+
+/* heros */
+.hero {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.herotxt {
+    max-width: 520px;
+}
+
+.herotxt h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.herotxt p {
+    margin-bottom: 30px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.herotxt button {
+    padding: 14px 32px;
+    background: #f53838;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(245, 56, 56, 0.3);
+    
+}
+
+.heroimg {
+    width: 520px;
+    
+}
+
+/* Section */
+.stats {
+  max-width: 1100px;
+  margin: 100px auto;
+  padding: 0 20px;
+}
+
+/* Box putih */
+.stat-box {
+  background: #fff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* Item */
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Icon bulat */
+.icon {
+  width: 55px;
+  height: 55px;
+  background: #fdecec;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Image icon */
+.icon img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* Text */
+.text h3 {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.text p {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Garis pemisah */
+.garis {
+  width: 1px;
+  height: 45px;
+  background: #ddd;
+}
+
+
